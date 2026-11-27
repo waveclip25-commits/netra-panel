@@ -1,3 +1,11 @@
 name = "netra-panel1"
-main = "worker.js"
+main = "_worker.js"
 compatibility_date = "2026-11-26"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "kv"
+id = "83825f6b72a34712a0cada98a3d7b2a2"
+
+[observability]
+enabled = true
