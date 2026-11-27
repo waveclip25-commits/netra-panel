@@ -1,5 +1,5 @@
 name = "netra-panel1"
-main = "_worker.js"
+main = "worker.js"
 compatibility_date = "2026-11-26"
 workers_dev = true
 
